@@ -328,6 +328,7 @@ from agate.table.print_table import print_table
 from agate.table.rename import rename
 from agate.table.scatterplot import scatterplot
 from agate.table.select import select
+from agate.table.session_funnel import session_funnel
 from agate.table.to_csv import to_csv
 from agate.table.to_json import to_json
 from agate.table.where import where
@@ -361,6 +362,7 @@ Table.print_table = print_table
 Table.rename = rename
 Table.scatterplot = scatterplot
 Table.select = select
+Table.session_funnel = session_funnel
 Table.to_csv = to_csv
 Table.to_json = to_json
 Table.where = where

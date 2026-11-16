@@ -1,6 +1,7 @@
 1.14.3 - Unreleased
 -------------------
 
+- feat: :meth:`.Table.session_funnel` computes a correctable session funnel over an events table. Sessions are formed per user from all activities using a maximum gap between adjacent events, and an ordered chain of steps is matched within each session under a time limit, with a single moment never advancing two steps. The returned :class:`.SessionFunnel` exposes the event attribution, session progress and a report of per-step reach counts and conversion rates by session start date as native tables, and :meth:`.SessionFunnel.update` applies corrections (backfilled, changed or deleted events) recomputing only the affected users.
 - feat: :class:`.Median`, :class:`.Percentiles`, :class:`.Quartiles`, :class:`.Quintiles`, :class:`.Deciles` and :class:`.IQR` can be applied to :class:`.TimeDelta` columns, like :class:`.Sum` and :class:`.Mean`.
 - fix: :meth:`.Table.distinct` now deduplicates rows when ``key`` is a sequence of column names.
 - fix: :class:`.Rank` ranks null values last when ``reverse=True``.

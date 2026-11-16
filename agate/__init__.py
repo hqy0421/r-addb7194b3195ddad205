@@ -10,6 +10,7 @@ from agate.mapped_sequence import MappedSequence
 from agate.rows import Row
 from agate.table import Table
 from agate.tableset import TableSet
+from agate.funnel import SessionFunnel
 from agate.testcase import AgateTestCase
 from agate.type_tester import TypeTester
 from agate.utils import *
